@@ -17,6 +17,10 @@ Six end-to-end quant finance projects, each with tests:
 | [volatility-trading-model](https://github.com/zheyuzy/volatility-trading-model) | GARCH family (GJR/EGARCH with Student-t), HAR-RV forecasts, QLIKE evaluation, implied-vs-realized signal backtest |
 | [portfolio-optimisation](https://github.com/zheyuzy/portfolio-optimisation) | Mean-variance, Black-Litterman, risk parity and HRP, with RMT-denoised covariance, Almgren-Chriss costs and bootstrap Sharpe intervals |
 
+## BTC Live Trading Framework
+
+[btc-live-trading](https://github.com/zheyuzy/btc-live-trading) — event-driven backtest/paper engine for Deribit BTC perpetuals: same strategy code in both modes (next-bar fills, inverse-perp PnL in BTC, 8h funding ledger, drawdown kill switch). Strategies from the sidekicks above (funding carry, trend/vol-target, DVOL VRP) must pass Bailey & López de Prado promotion gates — Deflated Sharpe > 0.95, PBO < 0.15, every trial logged — before they are allowed anywhere near live trading.
+
 ## Other work
 
 - [GARCH-LSTM-model-on-ETH-BTC-pair](https://github.com/zheyuzy/GARCH-LSTM-model-on-ETH-BTC-pair) — hybrid GARCH+LSTM volatility model for the ETH/BTC pair with walk-forward backtests
