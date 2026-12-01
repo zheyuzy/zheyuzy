@@ -13,7 +13,7 @@ Six end-to-end projects, each with tests. Every backtest reports what survives r
 
 | Project | What it does |
 | --- | --- |
-| [market-data-pipeline](https://github.com/zheyuzy/market-data-pipeline) | Daily OHLCV pipeline (yfinance → SQLite) with microstructure features: Corwin-Schultz/Roll spreads, Amihud illiquidity, Kyle lambda |
+| [market-data-pipeline](https://github.com/zheyuzy/market-data-pipeline) | Daily OHLCV pipeline (Alpaca API → SQLite) with microstructure features: Corwin-Schultz/Roll spreads, Amihud illiquidity, Kyle lambda |
 | [alpha-factor-research](https://github.com/zheyuzy/alpha-factor-research) | Momentum, value and quality factors, validated with purged CV, Deflated Sharpe, PBO and IC decay |
 | [time-series-forecasting](https://github.com/zheyuzy/time-series-forecasting) | ARIMA vs LSTM vs Transformer, walk-forward, with Diebold-Mariano tests and cost-aware economic PnL |
 | [options-pricing-greeks](https://github.com/zheyuzy/options-pricing-greeks) | Black-Scholes, binomial, Monte Carlo — plus Heston with calibration, SABR and SVI volatility surface |
