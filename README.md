@@ -4,18 +4,18 @@ Financial engineer. BEng Electrical & Electronic Engineering, NTU (2022). MSc Fi
 
 I work on market microstructure, volatility modelling, and ML for trading — mostly Python, with C++, SQL and MATLAB when needed.
 
-## Quant Projects
+## Quant Projects 2027
 
 Six end-to-end quant finance projects, each with tests:
 
 | Project | What it does |
 | --- | --- |
-| [market-data-pipeline](https://github.com/zheyuzy/market-data-pipeline) | Daily OHLCV pipeline: yfinance → SQLite raw/clean layers, corporate-action adjustment, returns and rolling volatility features |
-| [alpha-factor-research](https://github.com/zheyuzy/alpha-factor-research) | Momentum (12-1), value and quality factors; monthly long-short quintile backtests with costs, IC, Sharpe and turnover |
-| [time-series-forecasting](https://github.com/zheyuzy/time-series-forecasting) | ARIMA vs LSTM vs Transformer on walk-forward validation with in-fold scaling and a naive baseline |
-| [options-pricing-greeks](https://github.com/zheyuzy/options-pricing-greeks) | Black-Scholes with Greeks, binomial tree (European/American), Monte Carlo, put-call parity checks, implied volatility solver |
-| [volatility-trading-model](https://github.com/zheyuzy/volatility-trading-model) | GARCH(1,1) forecasts, realized-vol estimators, implied-vs-realized signal with a variance-swap-style backtest |
-| [portfolio-optimisation](https://github.com/zheyuzy/portfolio-optimisation) | Mean-variance, Black-Litterman and risk parity, compared out-of-sample against equal weight |
+| [market-data-pipeline](https://github.com/zheyuzy/market-data-pipeline) | Daily OHLCV pipeline: yfinance → SQLite raw/clean layers, corporate-action adjustment, plus microstructure features — Corwin-Schultz/Roll spreads, Amihud illiquidity, Kyle lambda |
+| [alpha-factor-research](https://github.com/zheyuzy/alpha-factor-research) | Momentum (12-1), value and quality factors; long-short quintile backtests validated with purged CV, Deflated Sharpe, PBO and IC decay |
+| [time-series-forecasting](https://github.com/zheyuzy/time-series-forecasting) | ARIMA vs LSTM vs Transformer, walk-forward; Diebold-Mariano tests and cost-aware economic PnL, not just RMSE |
+| [options-pricing-greeks](https://github.com/zheyuzy/options-pricing-greeks) | Black-Scholes, binomial, Monte Carlo — plus Heston stochastic vol with calibration, SABR and SVI volatility surface |
+| [volatility-trading-model](https://github.com/zheyuzy/volatility-trading-model) | GARCH family (GJR/EGARCH with Student-t), HAR-RV forecasts, QLIKE evaluation, implied-vs-realized signal backtest |
+| [portfolio-optimisation](https://github.com/zheyuzy/portfolio-optimisation) | Mean-variance, Black-Litterman, risk parity and HRP, with RMT-denoised covariance, Almgren-Chriss costs and bootstrap Sharpe intervals |
 
 ## Other work
 
