@@ -4,7 +4,7 @@ Financial engineer. BEng Electrical & Electronic Engineering, NTU (2022). MSc Fi
 
 I work on market microstructure, volatility modelling, and ML for trading — mostly Python, with C++, SQL and MATLAB when needed.
 
-## Quant Projects 2027
+## Quant Projects
 
 Six end-to-end quant finance projects, each with tests:
 
